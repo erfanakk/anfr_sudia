@@ -1,0 +1,58 @@
+2025-06-22 12:55:23,280 - INFO - Starting LPR system
+2025-06-22 12:55:23,280 - INFO - Initializing LPR system with config: config.json
+2025-06-22 12:55:23,280 - INFO - Loading YOLO models...
+2025-06-22 12:55:35,333 - INFO - Loading character classifier from: models/model_char.pt
+2025-06-22 12:55:35,369 - INFO - Character classifier loaded successfully
+2025-06-22 12:55:35,369 - INFO - All models loaded successfully
+2025-06-22 12:55:35,369 - INFO - Initialized CarTracker with max_frames_missing=30
+2025-06-22 12:55:35,379 - INFO - Created directories: car, plate
+2025-06-22 12:55:35,380 - INFO - Character mapping initialized with 27 characters
+2025-06-22 12:55:35,613 - INFO - Opened video source: TEST/video_test.mov
+2025-06-22 12:55:47,210 - INFO - Frame dimensions set to: 243x1950
+2025-06-22 12:55:49,173 - WARNING - Plate text too short for validation: R
+2025-06-22 12:55:49,712 - INFO - Successfully recognized plate with valid format: 3063NKR
+2025-06-22 12:55:51,213 - INFO - Saved detection data to detection_logs\2025-06-22.json
+2025-06-22 12:55:51,239 - INFO - Saved car image: car\2025\06\22\car_1_12-55-51.jpg
+2025-06-22 12:55:51,245 - INFO - Saved plate image: plate\2025\06\22\plate_3063NKR_12-55-51.jpg
+2025-06-22 12:55:51,246 - INFO - Successfully processed car 1 with plate 3063NKR, color white, make Toyota, and direction Right
+2025-06-22 12:56:06,265 - INFO - Successfully recognized plate with valid format: 8956JTB
+2025-06-22 12:56:06,474 - INFO - Saved detection data to detection_logs\2025-06-22.json
+2025-06-22 12:56:06,514 - INFO - Saved car image: car\2025\06\22\car_6_12-56-06.jpg
+2025-06-22 12:56:06,519 - INFO - Saved plate image: plate\2025\06\22\plate_8956JTB_12-56-06.jpg
+2025-06-22 12:56:06,519 - INFO - Successfully processed car 6 with plate 8956JTB, color white, make Mitsubishi, and direction Right
+2025-06-22 12:56:40,924 - INFO - Successfully recognized plate with valid format: 7315ZZJ
+2025-06-22 12:56:41,110 - INFO - Saved detection data to detection_logs\2025-06-22.json
+2025-06-22 12:56:41,165 - INFO - Saved car image: car\2025\06\22\car_11_12-56-41.jpg
+2025-06-22 12:56:41,176 - INFO - Saved plate image: plate\2025\06\22\plate_7315ZZJ_12-56-41.jpg
+2025-06-22 12:56:41,176 - INFO - Successfully processed car 11 with plate 7315ZZJ, color red, make kia, and direction Right
+2025-06-22 12:56:48,431 - WARNING - Failed to read frame from video source
+2025-06-22 12:56:48,514 - INFO - LPR system shutdown complete
+2025-06-22 13:33:21,893 - INFO - Starting LPR system
+2025-06-22 13:33:21,893 - INFO - Initializing LPR system with config: config.json
+2025-06-22 13:33:21,894 - INFO - Loading YOLO models...
+2025-06-22 13:33:24,346 - INFO - Loading character classifier from: models/model_char.pt
+2025-06-22 13:33:24,351 - INFO - Character classifier loaded successfully
+2025-06-22 13:33:24,351 - INFO - All models loaded successfully
+2025-06-22 13:33:24,352 - INFO - Initialized CarTracker with max_frames_missing=30
+2025-06-22 13:33:24,352 - INFO - Created directories: car, plate
+2025-06-22 13:33:24,353 - INFO - Character mapping initialized with 27 characters
+2025-06-22 13:33:24,417 - INFO - Opened video source: TEST/video_test.mov
+2025-06-22 13:33:28,412 - INFO - Frame dimensions set to: 243x1950
+2025-06-22 13:33:29,028 - WARNING - Plate text too short for validation: R
+2025-06-22 13:33:29,222 - INFO - Successfully recognized plate with valid format: 3063NKR
+2025-06-22 13:33:29,691 - INFO - Saved detection data to detection_logs\2025-06-22.json
+2025-06-22 13:33:29,698 - INFO - Saved car image: car\2025\06\22\car_1_13-33-29.jpg
+2025-06-22 13:33:29,699 - INFO - Saved plate image: plate\2025\06\22\plate_3063NKR_13-33-29.jpg
+2025-06-22 13:33:29,700 - INFO - Successfully processed car 1 with plate 3063NKR, color white, make Toyota, and direction Right
+2025-06-22 13:33:36,116 - INFO - Successfully recognized plate with valid format: 8956JTB
+2025-06-22 13:33:36,190 - INFO - Saved detection data to detection_logs\2025-06-22.json
+2025-06-22 13:33:36,204 - INFO - Saved car image: car\2025\06\22\car_6_13-33-36.jpg
+2025-06-22 13:33:36,205 - INFO - Saved plate image: plate\2025\06\22\plate_8956JTB_13-33-36.jpg
+2025-06-22 13:33:36,206 - INFO - Successfully processed car 6 with plate 8956JTB, color white, make Mitsubishi, and direction Right
+2025-06-22 13:33:50,259 - INFO - Successfully recognized plate with valid format: 7315ZZJ
+2025-06-22 13:33:50,345 - INFO - Saved detection data to detection_logs\2025-06-22.json
+2025-06-22 13:33:50,374 - INFO - Saved car image: car\2025\06\22\car_11_13-33-50.jpg
+2025-06-22 13:33:50,379 - INFO - Saved plate image: plate\2025\06\22\plate_7315ZZJ_13-33-50.jpg
+2025-06-22 13:33:50,379 - INFO - Successfully processed car 11 with plate 7315ZZJ, color red, make kia, and direction Right
+2025-06-22 13:33:53,435 - WARNING - Failed to read frame from video source
+2025-06-22 13:33:53,468 - INFO - LPR system shutdown complete

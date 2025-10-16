@@ -1,0 +1,32 @@
+{
+    "1": [
+        {
+            "timestamp": "13:33:29",
+            "car_id": 1,
+            "plate_text": "3063NKR",
+            "car_color": "white",
+            "direction": "Right",
+            "car_make": "Toyota"
+        }
+    ],
+    "6": [
+        {
+            "timestamp": "13:33:36",
+            "car_id": 6,
+            "plate_text": "8956JTB",
+            "car_color": "white",
+            "direction": "Right",
+            "car_make": "Mitsubishi"
+        }
+    ],
+    "11": [
+        {
+            "timestamp": "13:33:50",
+            "car_id": 11,
+            "plate_text": "7315ZZJ",
+            "car_color": "red",
+            "direction": "Right",
+            "car_make": "kia"
+        }
+    ]
+}

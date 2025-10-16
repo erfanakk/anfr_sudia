@@ -1,0 +1,37 @@
+{
+    "dirSave": "car",
+    "dirSave_plate":"plate",
+    "weightsChar": "models/char_detection/weights/best.pt",
+    "weightsPlate": "models/plate_detection/weights/best.pt",
+    "weightsLogo_detection": "models/logodetection/weights/best.pt",
+    "weightsLogo_classification": "models/logoclassification/weights/best.pt",
+    "weightscolor_classification": "models/color_classification/weights/best.pt",
+    "modelPathClassification": "models/model_char.pt",
+    "json_save_path":"detection_logs", 
+    "img_size": 640,
+    "img_sizeStr": 50,
+    "car_conf": 0.4,
+    "plate_conf": 0.4,
+    "char_conf_detection": 0.35,
+    "char_conf_classification":0.4,
+
+    "color_cls_conf": 0.3,
+    "min_plate_area": 1000,
+    "logo_conf": 0.4,
+    "logo_cls_conf": 0.5
+,
+    "lines": [
+        {
+            "lineName": "1",
+            "source": "TEST/video_test.mov",
+            "logs": true,
+            "classes": ["plt"],
+            "classesString": [
+                "0", "1", "2", "3", "4", "5", "6", "7", "8", "9",
+                "A", "B", "D", "E", "G", "H", "J", "K", "L", "N",
+                "R", "S", "T", "U", "V", "X", "Z"
+            ],
+            "device": "0"
+        }
+    ]
+}
